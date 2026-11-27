@@ -1,0 +1,46 @@
+template_id,template_str
+1,<*> <*> <*> INFO dfs.DataNode$DataXceiver: Receiving block <*> src: <*> dest: <*>
+2,<*> <*> <*> INFO dfs.FSNamesystem: BLOCK* NameSystem.allocateBlock: <*> <*>
+3,<*> <*> <*> INFO dfs.DataNode$PacketResponder: PacketResponder <*> for block <*> <*>
+4,<*> <*> <*> INFO dfs.DataNode$PacketResponder: Received block <*> of size <*> from <*>
+5,<*> <*> <*> INFO dfs.FSNamesystem: BLOCK* NameSystem.addStoredBlock: blockMap updated: <*> is added to <*> size <*>
+6,<*> <*> <*> INFO dfs.DataNode$DataXceiver: Received block <*> src: <*> dest: <*> of size <*>
+7,<*> <*> <*> INFO dfs.DataNode$DataTransfer: <*> block <*> to <*>
+8,081109 203521 19 INFO <*> <*> <*> <*> to <*> <*> <*> <*> <*> 10.251.71.193:50010
+9,<*> <*> <*> INFO dfs.DataNode$DataXceiver: <*> Served block <*> to <*>
+10,<*> <*> 19 INFO dfs.FSNamesystem: BLOCK* ask <*> to replicate <*> to datanode(s) <*> <*>
+11,<*> <*> <*> INFO dfs.DataNode: <*> Starting thread to transfer block <*> to <*> <*>
+12,<*> <*> 19 INFO dfs.FSNamesystem: BLOCK* ask <*> to replicate <*> to datanode(s) <*>
+13,<*> <*> <*> INFO dfs.DataNode: <*> Starting thread to transfer block <*> to <*>
+14,<*> <*> 13 INFO dfs.DataBlockScanner: Verification succeeded for <*>
+15,<*> <*> <*> INFO dfs.DataNode$DataXceiver: writeBlock <*> received exception <*>
+16,<*> <*> <*> INFO dfs.DataNode$PacketResponder: PacketResponder <*> <*> Exception <*>
+17,<*> <*> <*> INFO dfs.DataNode$DataXceiver: writeBlock <*> received exception java.io.IOException: Could not read from stream
+18,<*> <*> <*> INFO dfs.FSDataset: Deleting block <*> file <*>
+19,<*> <*> <*> INFO dfs.DataNode$BlockReceiver: Receiving empty packet for block <*>
+20,<*> <*> <*> INFO dfs.DataNode$BlockReceiver: Exception in receiveBlock for block <*> java.io.IOException: Connection reset by peer
+21,<*> <*> <*> INFO <*> <*> <*> <*> <*> java.io.IOException: Connection reset by peer
+22,<*> <*> <*> WARN dfs.FSNamesystem: BLOCK* NameSystem.addStoredBlock: Redundant addStoredBlock request received for <*> on <*> size <*>
+23,<*> <*> <*> INFO <*> <*> <*> <*> <*> java.net.SocketTimeoutException: <*> millis timeout while waiting for channel to be ready for <*> ch : java.nio.channels.SocketChannel[connected <*> <*>
+24,<*> <*> <*> INFO <*> <*> <*> <*> <*> java.io.InterruptedIOException: Interruped while waiting for IO on channel java.nio.channels.SocketChannel[connected <*> <*> <*> millis timeout left.
+25,<*> <*> <*> INFO dfs.DataNode$BlockReceiver: Exception in receiveBlock for block <*> <*>
+26,<*> <*> <*> INFO dfs.DataNode$BlockReceiver: Changing block file offset of block <*> from 0 to <*> meta file offset to <*>
+27,<*> <*> <*> INFO dfs.DataNode$BlockReceiver: <*> writing block <*> to mirror <*>
+28,<*> <*> <*> INFO dfs.DataNode$BlockReceiver: Exception in receiveBlock for block <*> java.io.InterruptedIOException: Interruped while waiting for IO on channel java.nio.channels.SocketChannel[connected <*> <*> <*> millis timeout left.
+29,<*> <*> <*> INFO dfs.DataNode$PacketResponder: PacketResponder <*> <*> Exception java.io.IOException: Broken pipe
+30,"<*> <*> <*> INFO dfs.DataNode$DataXceiver: writeBlock <*> received exception java.io.IOException: Block <*> is valid, and cannot be written to."
+31,<*> <*> <*> WARN dfs.DataNode$DataTransfer: <*> to transfer <*> to <*> got java.io.IOException: Connection reset by peer
+32,<*> <*> <*> INFO dfs.FSNamesystem: BLOCK* NameSystem.delete: <*> is added to invalidSet of <*>
+33,<*> <*> <*> WARN dfs.FSDataset: Unexpected error trying to delete block <*> BlockInfo not found in volumeMap.
+34,<*> <*> <*> INFO dfs.FSNamesystem: BLOCK* NameSystem.addStoredBlock: addStoredBlock request received for <*> on <*> size <*> But it does not belong to any file.
+35,<*> <*> <*> WARN dfs.DataNode$DataXceiver: <*> exception while serving <*> to <*>
+36,<*> <*> <*> INFO dfs.DataNode$BlockReceiver: Exception in receiveBlock for block <*> java.net.SocketTimeoutException: <*> millis timeout while waiting for channel to be ready for write. ch : java.nio.channels.SocketChannel[connected <*> <*>
+37,<*> <*> <*> INFO dfs.FSDataset: Reopen Block <*>
+38,081110 <*> 19 INFO dfs.FSNamesystem: BLOCK* Removing block <*> from neededReplications as it does not belong to any file.
+39,<*> <*> 16 WARN dfs.PendingReplicationBlocks$PendingReplicationMonitor: PendingReplicationMonitor timed out block <*>
+40,<*> <*> <*> INFO dfs.DataNode$DataXceiver: writeBlock <*> received exception java.io.IOException: <*> <*>
+41,<*> <*> <*> INFO dfs.DataNode$PacketResponder: PacketResponder <*> 1 Exception java.io.InterruptedIOException: Interruped while waiting for IO on channel java.nio.channels.SocketChannel[closed]. <*> millis timeout left.
+42,081111 033342 18865 INFO dfs.DataNode$DataXceiver: writeBlock blk_1684134505299265593 received exception java.net.NoRouteToHostException: No route to host
+43,081111 <*> <*> WARN dfs.DataBlockScanner: Adding an already existing block <*>
+44,081111 <*> <*> INFO dfs.DataNode$BlockReceiver: Exception in receiveBlock for block <*> java.io.IOException: Broken pipe
+45,081111 <*> <*> INFO dfs.DataNode$PacketResponder: PacketResponder <*> 1 Exception java.io.IOException: The stream is closed

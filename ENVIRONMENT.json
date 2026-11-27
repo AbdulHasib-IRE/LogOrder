@@ -1,0 +1,15 @@
+{
+ "export_time": "2026-11-27 19:33:34",
+ "python": "3.13.16",
+ "platform": "Linux-6.6.159+-x86_64-with-glibc2.39",
+ "packages_in_export_session": {
+  "numpy": "2.4.6",
+  "pandas": "2.2.3",
+  "scipy": "1.16.3",
+  "scikit-learn": "1.6.1",
+  "torch": "2.14.1+cu130",
+  "drain3": "not installed in this export session",
+  "sentence-transformers": "5.7.0"
+ },
+ "note": "Training ran on Colab GPUs: NVIDIA L4 for Cells 3-8B, Tesla T4 for Cells 9-16 (see R2_09_gpu.json and the per-cell headers). Cells 15-16 used sentence-transformers 5.7.0 with torch 2.14.1 on a Tesla T4. Library versions printed by each cell are in the notebook outputs."
+}

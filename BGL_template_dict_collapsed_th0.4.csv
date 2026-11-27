@@ -1,0 +1,528 @@
+template_id,template_str
+1,instruction cache parity error corrected
+2,MidplaneSwitchController performing bit sparing on <*> bit <*>
+3,generating <*>
+4,"<*> ddr errors(s) detected and corrected on rank 0, symbol <*> bit <*>"
+5,<*> <*> <*> error(s) (dcr <*> detected and corrected
+6,CE sym <*> at <*> mask <*>
+7,total of <*> ddr error(s) detected and corrected
+8,ddr: activating redundant bit steering: rank=0 <*>
+9,"ddr: excessive soft failures, consider replacing the card"
+10,"ciod: Error loading <*> invalid or missing program image, No such file or directory"
+11,<*> double-hummer alignment exceptions
+12,<*> tree receiver <*> in re-synch state event(s) (dcr <*> detected
+13,idoproxydb has been started: $Name: <*> $ Input parameters: -enableflush -loguserinfo db.properties BlueGene1
+14,ciodb has been restarted.
+15,mmcs_db_server has been started: <*> --useDatabase BGL --dbproperties <*> --iolog /bgl/BlueLight/logs/BGL --reconnect-blocks all
+16,ciod: LOGIN <*> failed: No such file or directory
+17,ciod: failed to read message prefix on control stream (CioStream socket to <*>
+18,data TLB error interrupt
+19,instruction address: <*>
+20,machine check <*>
+21,machine check status register: <*>
+22,summary...........................1
+23,instruction plb <*>
+24,data <*> plb <*>
+25,tlb <*>
+26,i-cache parity error..............0
+27,d-cache <*> parity <*>
+28,imprecise machine <*>
+29,machine state register: <*>
+30,wait state enable.................0
+31,critical input interrupt <*>
+32,external input interrupt <*>
+33,problem state <*>
+34,floating point <*> <*>
+35,floating pt ex mode <*> <*>
+36,debug wait enable.................0
+37,debug interrupt enable............0
+38,instruction address space.........0
+39,data address space................0
+40,core configuration register: <*>
+41,disable store gathering..................0
+42,disable apu instruction broadcast........0
+43,disable trace broadcast..................0
+44,guaranteed <*> cache block <*>
+45,force load/store alignment...............0
+46,icache prefetch <*>
+47,general purpose registers:
+48,0:00000000 <*> 2:1eeeeeee <*>
+49,<*> 5:00460000 6:00000000 <*>
+51,<*> 13:1eeeeeee 14:ffffffff <*>
+52,16:00000000 17:00000000 <*> <*>
+53,20:00000000 <*> 22:00000000 <*>
+54,24:1fefff40 <*> 26:1fefff60 <*>
+56,special purpose registers:
+58,rts panic! - stopping execution
+59,<*> torus receiver <*> input pipe error(s) (dcr <*> detected and corrected
+60,data address: <*>
+61,4:0000000e 5:000865b0 <*> <*>
+63,16:00000000 17:00089b10 <*> <*>
+64,20:00008000 21:001e7e94 <*> <*>
+65,<*> <*> 26:000865b0 27:00089ae0
+66,<*> <*> 30:0000000e 31:000865b0
+68,rts internal error
+69,<*> 13:1eeeeeee <*> 15:00000001
+71,ciod: Message code <*> is not <*> or 4294967295
+72,ciod: pollControlDescriptors: Detected the debugger died.
+73,ciod: for node <*> read continuation request but ioState is 0
+74,ciod: cpu 0 at treeaddr <*> sent unrecognized message 0xffffffff
+75,machine check interrupt (bit=0x1d): L2 dcache unit data parity error
+76,<*> <*> 2:1eeeeeee 3:00000000
+77,4:00088750 5:00088740 <*> <*>
+79,20:fffffff4 21:00000008 <*> <*>
+83,ciod: LOGIN <*> failed: <*> <*>
+84,machine check interrupt <*> <*> <*> <*> error
+85,L3 <*> <*> register: <*>
+86,start <*>
+87,disable speculative access...............0
+88,close EDRAM pages as soon as possible....0
+89,size of scratchpad portion of L3.........0 (0M)
+90,disable all access to cache directory....0
+91,write buffer commit threshold............2
+92,size of DDR we are caching...............1 (512M)
+93,prefetch depth for <*> <*>
+94,max number of outstanding prefetches.....7
+95,turn on hidden refreshes.................1
+96,disable write lines 2:4..................0
+97,capture first <*> <*> error address..0
+98,disable flagging of DDR UE's as major internal error.0
+99,correctable error detected in directory <*>
+100,uncorrectable error detected in <*> <*>
+101,correctable error detected in EDRAM bank <*>
+102,uncorrectable error detected in EDRAM bank <*>
+103,parity error in <*> <*>
+104,parity error in read queue <*>
+105,number of correctable errors detected in L3 <*>
+106,interrupt threshold...0
+107,number of lines with parity errors written to L3 <*>
+108,DDR machine check register: 0x00000000 <*>
+109,memory and bus summary...........................0
+110,command manager unit summary.....................0
+111,memory manager <*> <*>
+112,memory manager <*> <*> <*>
+113,memory manager <*>
+114,state machine....................................0
+115,memory manager / command manager address parity..0
+116,regctl scancom interface.........................0
+117,DDR failing info register: <*>
+118,capture <*>
+119,symbol................15
+120,mask..................0x40
+121,miscompare............0
+122,uncorrectable <*>
+123,address parity error..0
+124,correctable <*>
+125,qw trapped............0
+126,chip select...........0
+127,DDR failing data registers: <*> <*>
+128,0x00000000 <*>
+129,DDR failing address register: <*> <*>
+130,4:00000000 5:00000000 <*> <*>
+131,<*> 9:00000001 10:1fe00000 <*>
+136,PrepareForService is being done on this <*> <*> <*> <*> mType(4)) by root
+137,PrepareForService shutting down <*> <*> <*> <*> <*> as part of Service Action <*>
+138,EndServiceAction is restarting the <*> in midplane <*> as part of Service Action <*>
+139,EndServiceAction <*> performed upon <*> by <*>
+140,Node card is not fully functional
+141,Can not get assembly information for node card
+142,Node card status: no ALERTs are active. Clock Mode is Low. Clock Select is Midplane. Phy JTAG Reset is asserted. ASIC JTAG Reset is <*> <*> <*> <*> <*> <*> <*> <*> <*> <*> <*> <*> <*> <*> <*> <*> <*> <*> <*> <*> <*> <*> <*> <*> <*> <*> <*> OK. MPGOOD ERROR LATCH IS ACTIVE. The 2.5 volt rail is OK. The 1.5 volt rail is OK.
+143,Node card VPD check: <*> node in processor card slot <*> do not match. VPD ecid <*> found <*>
+144,ciod: sendMsgToDebugger: error sending PROGRAM_EXITED message to debugger.
+148,<*> <*> 18:00000000 19:00000000
+153,4:00085fd8 5:000865b0 <*> <*>
+154,<*> 9:00000400 <*> 11:c0018000
+155,<*> 13:1eeeeeee 14:2e8ba2e9 <*>
+158,<*> 29:000000e3 <*> 31:00000001
+169,<*> torus <*> <*> <*> error(s) (dcr <*> detected and corrected
+170,<*> correctable errors exceeds threshold (iar <*> lr <*>
+185,20:00000000 21:ffffffff <*> <*>
+189,Starting SystemController
+190,Controlling BG/L rows [ 0 1 2 3 ]
+191,Running as background command
+192,data storage interrupt
+193,exception syndrome register: <*>
+194,machine check: i-fetch......................0
+195,program interrupt: <*> <*>
+196,floating point <*>
+197,store <*>
+198,data store interrupt caused by <*>
+199,auxiliary processor.........................0
+200,byte ordering exception.....................0
+201,program interrupt: fp cr update.............0
+202,program interrupt: fp cr field .............0
+205,8:00000004 9:4e800020 <*> <*>
+216,external input interrupt (unit=0x02 <*> torus sender <*> retransmission error was corrected
+217,external input interrupt (unit=0x01 bit=0x09): number of corrected SRAM errors has exceeded threshold
+218,suppressing further interrupts of same type
+219,symbol................0
+220,mask..................0x00
+221,<*> 0x00000000
+224,<*> 13:1eeeeeee <*> 15:00230000
+230,Ido chip status changed: <*> <*> <*> <*> status=M <*> <*> <*> <*> <*> 2005
+243,<*> 29:00000000 <*> 31:1fefff60
+248,12:00000000 13:1eeeeeee <*> <*>
+254,BGLMaster has been started: ./BGLMaster --consoleip 127.0.0.1 --consoleport 32035 --configfile bglmaster.init
+255,BglIdoChip table has <*> IDOs with the same IP address <*>
+256,<*> IpAddress(10.0.0.237) Status(A)
+257,<*> IpAddress(10.0.1.12) Status(A)
+258,<*> IpAddress(10.0.1.8) Status(A)
+259,"While initializing <*> card iDo machine with LP of <*> caught java.io.IOException: Could not contact iDo with <*> and <*> because java.lang.RuntimeException: Communication error: (DirectIDo for Uninitialized DirectIDo for <*> is in state = COMMUNICATION_ERROR, sequenceNumberIsOk = false, ExpectedSequenceNumber = 0, Reply Sequence Number = -1, timedOut = true, retries = 200, timeout = 1000, Expected Op Command = 5, Actual Op Reply = -1, Expected Sync Command = 10, Actual Sync Reply = -1)"
+260,NodeCard VPD is corrupt
+261,"While initializing node card, ido with LP of <*> caught java.lang.IllegalStateException: IDo is not in functional state -- currently in state COMMUNICATION_ERROR"
+264,<*> <*> 18:00088804 19:00089b08
+266,24:00082d90 <*> <*> 27:00040000
+269,ciod: Unexpected eof at line <*> of node map file <*>
+270,ciod: Error creating node map from file <*> <*> <*> <*>
+271,"ddr: Unable to steer rank=0, <*> - rank is already steering symbol <*> Due to multiple symbols being over the correctable e"
+272,"rror threshold, consider replacing the card"
+273,"ddr: Unable to steer rank=0, <*> - rank is already steering symbol <*> Due to multiple symbols being over the <*>"
+274,"error threshold, consider replacing the card"
+275,symbol................7
+276,mask..................0x10
+284,24:00000000 <*> <*> 27:00000000
+287,PrepareForService is being done on this part <*> <*> <*> <*> <*> by <*>
+288,"ciod: Error loading <*> program image too big, <*> > <*>"
+289,critical input interrupt (unit=0x0b <*> warning for <*> <*> wire
+290,job <*> timed out. Block freed.
+291,<*> 5:80000000 <*> 7:00030000
+293,24:1fefff40 <*> 26:000c65b0 <*>
+295,program interrupt
+298,ciod: <*> <*> <*> <*> <*> <*> <*> at line <*> of node map file <*>
+299,<*> floating point alignment exceptions
+300,<*> <*> 6:00000000 7:00000010
+302,"Problem communicating with <*> <*> iDo machine with LP of <*> caught java.lang.IllegalStateException: while executing <*> Operation caught java.lang.RuntimeException: Communication error: (DirectIDo for com.ibm.ido.DirectIDo object <*> with image version 13 and card type <*> is in state = COMMUNICATION_ERROR, sequenceNumberIsOk = false, ExpectedSequenceNumber = <*> Reply Sequence Number = -1, timedOut = true, retries = 200, timeout = 1000, Expected Op Command = 2, Actual Op Reply = -1, Expected Sync Command = <*> Actual Sync Reply = -1)"
+303,"While initializing node card, ido with LP of <*> caught java.lang.IllegalStateException: while executing <*> Operation caught java.lang.RuntimeException: Communication error: (DirectIDo for com.ibm.ido.DirectIDo object <*> with image version 13 and card type 4] is in state = COMMUNICATION_ERROR, sequenceNumberIsOk = false, ExpectedSequenceNumber = <*> Reply Sequence Number = -1, timedOut = true, retries = 200, timeout = 1000, Expected Op Command = 2, Actual Op Reply = -1, Expected Sync Command = <*> Actual Sync Reply = -1)"
+304,Node card status: no ALERTs are active. Clock Mode is Low. Clock Select is Midplane. Phy JTAG Reset is asserted. ASIC JTAG Reset is <*> <*> <*> <*> <*> <*> <*> <*> <*> <*> <*> <*> <*> <*> <*> <*> <*> <*> <*> <*> <*> <*> <*> <*> <*> <*> <*> <*> <*> <*> <*> <*> <*> <*> <*> <*> <*> <*> <*> OK. THE 1.5 VOLT RAIL IS NOT OK.
+305,NodeCard temperature sensor chip <*> is not accessible
+306,NodeCard power module <*> is not accessible
+307,NodeCard VPD chip is not accessible
+308,"While initializing node card, ido with LP of FF:F2:9F:16:E6:86:00:0D:60:E9:19:79 caught java.lang.NullPointerException"
+309,"Node card status: ALERT 0, ALERT 1, ALERT 2, ALERT 3 is (are) active. Clock Mode is Low. Clock Select is Midplane. Phy JTAG Reset is asserted. ASIC JTAG Reset is not asserted. TEMPERATURE MASK IS ACTIVE. No temperature error. Temperature Limit Error Latch is clear. PGOOD is asserted. PGOOD error latch is clear. MPGOOD is OK. MPGOOD error latch is clear. The 2.5 volt rail is OK. The 1.5 volt rail is OK."
+310,<*> Message=Pll failed to lock
+311,<*> Message=ScomError
+312,<*> Message=Invalid JtagId = ffffffff
+313,MailboxMonitor::serviceMailboxes() lib_ido_error: -1019 socket closed
+314,mmcs_server exited normally with exit code <*>
+315,MidplaneSwitchController::sendTrain() port disconnected: R07-M1-L1-U19-E
+316,Node card status: no ALERTs are active. Clock Mode is Low. Clock Select is Midplane. Phy JTAG Reset is asserted. ASIC JTAG Reset is asserted. Temperature Mask is not active. No temperature error. Temperature Limit Error Latch is clear. PGOOD IS NOT ASSERTED. PGOOD ERROR LATCH IS ACTIVE. MPGOOD is OK. MPGOOD ERROR LATCH IS ACTIVE. The 2.5 volt rail is OK. The 1.5 volt rail is OK.
+317,"e error threshold, consider replacing the card"
+323,24:00000000 <*> 26:00000008 <*>
+326,ciod: Error opening node map file <*> No such file or directory
+327,shutdown complete
+328,machine check interrupt (bit=0x09): Torus/Tree/GI read error 0
+329,PrepareForService is being done on this Midplane <*> <*> <*> by <*>
+330,PrepareForService is being done on this rack <*> by <*>
+331,LinkCard power module U58 is not accessible
+332,NodeCard is not fully functional
+333,LinkCard is not fully functional
+334,this link card is not fully functional
+335,no ethernet link
+336,"rts: kernel terminated for reason <*> bad message header: <*> <*> <*> <*> cpu=0, <*> <*>"
+337,ciod: In packet from node <*> <*> message code 2 is not 3 or 4294967295 <*> <*> 00000001 00000000)
+338,4:000c5fd8 5:000c65b0 <*> <*>
+353,<*> 9:00000002 10:0fe00000 <*>
+355,ciod: Missing or invalid fields on line 1 of node map file <*>
+356,Power deactivated: <*>
+357,"Problem reading the ethernet arl entries fro the service card: java.lang.IllegalStateException: while executing I2C Operation caught java.lang.RuntimeException: Communication error: (DirectIDo for com.ibm.ido.DirectIDo object <*> with image version 9 and card type 2] is in state = COMMUNICATION_ERROR, sequenceNumberIsOk = false, ExpectedSequenceNumber = <*> Reply Sequence Number = <*> timedOut = true, retries = 200, timeout = 1000, Expected Op Command = 2, Actual Op Reply = <*> Expected Sync Command = 32, Actual Sync Reply = <*>"
+358,parity error.......0
+359,machine state register:
+360,machine state register: machine state register: machine state register: machine state register: machine state register: machine
+361,state register: machine state register: machine state register: machine state register: machine state register: machine state re
+362,gister: machine state register: machine state register: machine state register: machine state register: machine state register:
+363,New ido chip inserted into the database: <*> <*> <*> <*>
+364,"rts: kernel terminated for reason 1001rts: bad message header: invalid cpu, <*> <*> <*> <*>"
+365,"rts: kernel terminated for reason 1002rts: bad message header: too many packets, <*> cpu=0, <*> <*> <*>"
+366,<EMPTY_LINE>
+367,max=366
+368,20
+369,6
+370,MidplaneSwitchController::parityAlignment() pap failed: <*> <*> <*>
+371,ciod: Error creating node map from file <*> <*> <*> <*> <*>
+372,ciod: Error creating node map from file <*> <*> <*>
+373,4
+374,<*> max=366
+375,external input interrupt (unit=0x02 bit=0x00): uncorrectable torus error
+376,Torus non-recoverable error DCRs follow.
+377,DCR <*> : <*>
+378,8
+379,ax=366
+380,366
+381,2
+382,68
+385,MailboxMonitor::serviceMailboxes() lib_ido_error: -1114 unexpected socket error: Broken pipe
+386,mmcs_server exited abnormally due to signal: Aborted
+387,"ciod: Error loading <*> invalid or missing program image, <*> <*> <*>"
+388,<*> 5:00000000 <*> 7:00000000
+389,<*> 13:1eeeeeee <*> 15:00000040
+396,24:00000000 <*> 26:00000001 <*>
+398,0
+399,16
+400,48
+406,44
+407,1
+410,<*> 25:000277ec 26:00000002 <*>
+411,28:000894a4 <*> <*> 31:b0000040
+412,72
+413,247
+417,12:00088700 13:1eeeeeee <*> <*>
+418,98
+419,x=366
+420,"ciod: Error loading ../homme/build.Linux/preqx -n 1800: invalid or missing program image, No such file or directory"
+421,ciodb exited normally with exit code <*>
+422,<*> 1:0d8e7c40 2:1eeeeeee <*>
+425,12:00000008 13:1eeeeeee <*> <*>
+429,<*> <*> 30:00000008 31:00000008
+438,16:84000000 17:00000000 <*> <*>
+439,20:00000001 21:4c00010d <*> <*>
+440,28:1feaa340 <*> <*> 31:1feaa4c0
+447,Ido packet timeout
+448,MailboxMonitor::serviceMailboxes() lib_ido_error: -1033 BGLERR_IDO_PKT_TIMEOUT connection lost to node/link/service card
+449,ciod: Error reading message prefix after <*> on CioStream socket to <*> <*> <*> <*> <*>
+478,<*> 9:00000028 10:ffffffe8 <*>
+485,mmcs_server exited abnormally due to signal: Segmentation fault
+488,<*> 13:1eeeeeee 14:00240000 <*>
+496,<*> 17:000001d0 18:00000030 <*>
+503,<*> 13:1eeeeeee 14:00000000 <*>
+509,monitor caught java.lang.UnsupportedOperationException: power module <*> not present and is stopping
+510,While inserting monitor info into DB caught java.lang.NullPointerException
+511,"Node card VPD check: missing <*> node, VPD ecid <*> in processor card slot <*>"
+512,DeclareServiceNetworkCharacteristics has been run but the DB is not empty
+513,DeclareServiceNetworkCharacteristics has been run with the force option but the DB is not empty
+514,Added 8 subnets and 409600 addresses to DB
+515,Controlling BG/L rows [ 0 1 2 3 4 5 6 7 ]
+516,"Problem communicating with service card, ido chip: <*> java.lang.IllegalStateException: IDo is not in functional state -- currently in state COMMUNICATION_ERROR"
+517,"While initializing service card iDo with LP of <*> caught java.io.IOException: Could not contact iDo with <*> and <*> because java.lang.RuntimeException: Communication error: (DirectIDo for Uninitialized DirectIDo for <*> is in state = COMMUNICATION_ERROR, sequenceNumberIsOk = false, ExpectedSequenceNumber = 0, Reply Sequence Number = -1, timedOut = true, retries = 200, timeout = 1000, Expected Op Command = 5, Actual Op Reply = -1, Expected Sync Command = 10, Actual Sync Reply = -1)"
+518,"Expected 10 active FanModules, but found 9 ( Found J300 J301 J302 J303 J304 <*> <*> <*> <*> )."
+519,BGLMaster has been started: ./BGLMaster --consoleip 127.0.0.1 --consoleport 32035 --configfile bglmaster.init --autorestart y
+520,Found invalid node ecid in processor card slot <*> ecid 0000000000000000000000000000
+521,"Node card status: ALERT 0, ALERT 1, ALERT 2, ALERT 3 is (are) active. Clock Mode is Low. Clock Select is Midplane. Phy JTAG Reset is asserted. ASIC JTAG Reset is not asserted. Temperature Mask is not active. No temperature error. Temperature Limit Error Latch is clear. PGOOD is asserted. PGOOD error latch is clear. MPGOOD is OK. MPGOOD error latch is clear. The 2.5 volt rail is OK. The 1.5 volt rail is OK."
+522,idoproxy exited normally with exit code 0
+523,"Problem communicating with service card, ido chip: <*> java.io.IOException: Could not find EthernetSwitch on port:address 1:136"
+524,Bad cable going into LinkCard <*> Jtag <*> Port <*> - <*> bad wires
+525,Missing reverse cable: Cable <*> <*> <*> <*> --> <*> <*> <*> <*> is present BUT the reverse cable <*> <*> <*> <*> --> <*> <*> <*> <*> is missing
+526,Error: unable to mount filesystem
+527,Lustre mount FAILED : <*> : block_id : location
+528,idoproxydb hit ASSERT condition: ASSERT <*> Source <*> Source <*> Function=int <*> <*>
+529,"Target=ido://FF:F2:9F:16:E6:04:00:0D:60:E9:19:FB/JTAG/0 Message=JtagId All all zeros, power good may be low"
+530,Microloader Assertion
+531,VALIDATE_LOAD_IMAGE_CRC_IN_DRAM
+535,28:ffffc0c8 <*> <*> 31:000894a8
+536,"Problem communicating with service card, ido chip: <*> java.lang.IllegalStateException: while executing CONTROL Operation caught java.lang.RuntimeException: Communication error: (DirectIDo for com.ibm.ido.DirectIDo object <*> with image version 9 and card type 2] is in state = COMMUNICATION_ERROR, sequenceNumberIsOk = false, ExpectedSequenceNumber = <*> Reply Sequence Number = <*> timedOut = true, retries = 200, timeout = 1000, Expected Op Command = 2, Actual Op Reply = <*> Expected Sync Command = 8, Actual Sync Reply = <*>"
+537,idoproxydb hit ASSERT condition: ASSERT expression=!(nMsgLen > 0x10000) Source file=idomarshalerio.cpp Source line=1929 Function=int IdoMarshalerRecvBuffer::ReadBlock(IdoMsg::IdoMsgHdr*&)
+538,idoproxydb hit ASSERT condition: ASSERT expression=!(RecvMsgHdr.ulLen > 0x10000) Source file=idomarshalerio.cpp Source line=387 Function=virtual int IdoMarshalerIo::RunRecv()
+539,MidplaneSwitchController::receiveTrain() iap failed: <*> <*> ec000000
+540,rts tree/torus link training failed: wanted: <*> <*> <*> <*> <*> <*> <*> <*> <*> <*> C <*> <*> <*> Z+ Z-
+541,rts tree/torus link training failed: wanted: C X+ X- Y+ Y- Z+ Z- got: C <*> <*> <*> <*>
+542,rts tree/torus link training failed: wanted: A B C X+ X- Y+ Y- Z+ Z- got: A <*> <*> <*> <*> <*> <*> <*>
+543,rts tree/torus link training failed: wanted: <*> C X+ X- Y+ Y- Z+ Z- got: <*> C <*> <*> <*> <*>
+544,rts tree/torus link training failed: wanted: C X+ X- Y+ Y- Z+ Z- got: C <*> <*> <*> <*> <*>
+545,rts tree/torus link training failed: wanted: A B C X+ X- Y+ Y- Z+ Z- got: <*> <*> <*> <*> <*> <*> <*>
+546,rts tree/torus link training failed: wanted: A <*> <*> <*> <*> <*> <*> <*> <*> <*> <*> <*> <*> <*> Y- Z+
+547,rts tree/torus link training failed: wanted: <*> C X+ X- Y+ Y- Z+ Z- got: <*> C <*> <*> <*> <*> <*>
+548,rts tree/torus link training failed: wanted: C X+ X- Y+ Y- Z+ Z- got: C X+ Y- Z-
+549,rts tree/torus link training failed: wanted: <*> C X+ X- Y+ Y- Z+ Z- got: <*> C <*> <*> <*>
+550,rts tree/torus link training failed: wanted: A B C X+ X- Y+ Y- Z+ Z- got: <*> <*> <*> <*> <*> <*>
+551,"ddr: Unable to steer rank=0, <*> - rank is already steering symbol <*> Due to multiple symbols being over the correctable error threshold, consider replacing the card"
+556,<*> 1:1fea9d90 2:1eeeeeee <*>
+561,<*> 21:00000010 22:00000180 <*>
+562,24:00000003 <*> <*> 27:00000200
+565,ciodb exited abnormally due to signal: Aborted
+566,"ciod: Error loading <*> invalid or missing program image, Permission denied"
+567,ciod: generated <*> core files for program <*>
+568,rts: kernel terminated for reason <*>
+569,rts: bad message header: cpu <*> invalid <*> <*> <*> <*> <*> PSR1=00000000 <*> PIXF=00000007
+570,rts: bad message header: packet index <*> greater than max 366 <*> <*> <*> <*> <*> PSR1=00000000 <*> PIXF=00000007
+571,rts: bad message header: index 0 greater than total 0 <*> <*> 00000000 00000000) <*> PSR1=00000000 <*> PIXF=00000007
+572,rts: bad message header: expecting type <*> instead of type <*> <*> <*> <*> 00000000) <*> PSR1=00000000 <*> PIXF=00000007
+573,kernel panic
+574,external input interrupt (unit=0x05 bit=0x06): 1M tree receiver 2 in resynch mode
+575,mmcs_db_server has been started: ./mmcs_db_server --useDatabase BGL --dbproperties <*> --iolog /bgl/BlueLight/logs/BGL --reconnect-blocks all --shutdown-timeout <*>
+576,<*> 5:33333300 <*> 7:00030000
+578,<*> 5:00000000 6:00000010 <*>
+583,iar <*> dear <*>
+584,<*> IpAddress(0.0.0.0) Status(A)
+585,"NFS Mount failed on <*> slept <*> seconds, retrying <*>"
+586,CHECK_INITIAL_GLOBAL_INTERRUPT_VALUES
+587,Lustre mount FAILED : <*> : point /p/gb1
+588,mmcs_db_server has been started: ./mmcs_db_server --useDatabase BGL --dbproperties serverdb.properties --iolog /bgl/BlueLight/logs/BGL --reconnect-blocks all --no-reconnect-blocks
+598,EndServiceAction <*> was performed upon <*> by <*>
+600,<*> <*> 30:00089cd0 31:000894a8
+603,4:00000040 <*> 6:00000010 <*>
+605,20:00000000 21:40000000 <*> <*>
+609,<*> 5:00000001 <*> 7:ff00ff00
+610,<*> <*> 10:00000001 11:00000002
+611,24:00000000 <*> <*> 27:00000001
+612,<*> 29:00010000 <*> 31:88000000
+626,external input interrupt (unit=0x03 bit=0x01): tree header with no target waiting
+632,24:00000000 25:00000008 <*> <*>
+634,<*> <*> 2:1eeeeeee 3:00000004
+645,power module status fault detected on node card. status registers are: <*>
+659,<*> 13:1eeeeeee <*> 15:00000065
+680,<*> 9:00000000 10:00000000 <*>
+691,<*> <*> 18:00000010 19:00000000
+706,4:ffffffe0 <*> <*> 7:00000018
+711,<*> <*> 30:00000008 31:00378d10
+740,<*> 17:00000031 18:00000032 <*>
+755,pro
+756,program
+761,<*> 29:00000000 30:00000000 <*>
+774,24:00000000 25:00000000 <*> <*>
+795,symbol................13
+796,mask..................0x04
+800,<*> 1:0fee8a20 2:1eeeeeee <*>
+809,"Error getting detailed hw info for node, caught java.io.IOException: Problems with the chip, clear all resets"
+810,"Error getting detailed hw info for node, caught java.io.IOException: Problems with the chip, could not <*> <*> <*>"
+811,Node card status: no ALERTs are active. Clock Mode is Low. Clock Select is Midplane. Phy JTAG Reset is asserted. ASIC JTAG Reset is not asserted. Temperature Mask is not active. No temperature error. Temperature Limit Error Latch is clear. PGOOD IS NOT ASSERTED. PGOOD ERROR LATCH IS ACTIVE. MPGOOD IS NOT OK. MPGOOD ERROR LATCH IS ACTIVE. The 2.5 volt rail is OK. The 1.5 volt rail is OK.
+812,Node card status: no ALERTs are active. Clock Mode is Low. Clock Select is Midplane. Phy JTAG Reset is asserted. ASIC JTAG Reset is not asserted. Temperature Mask is not active. No temperature error. Temperature Limit Error Latch is clear. PGOOD IS NOT ASSERTED. PGOOD ERROR LATCH IS ACTIVE. MPGOOD IS NOT OK. MPGOOD ERROR LATCH IS ACTIVE. THE 2.5 VOLT RAIL IS NOT OK. THE 1.5 VOLT RAIL IS NOT OK.
+822,"Error sending packet on tree network, packet at address 00088480 is not aligned"
+823,data cache <*> parity error detected. attempting to correct
+824,"ddr: redundant bit steering failed, sequencer timeout"
+835,ddrSize == 256*1024*1024 || ddrSize == 512*1024*1024
+836,rts assertion failed: `personality->version == BGLPERSONALITY_VERSION' in `void start()' at start.cc:131
+837,<*> 5:00055920 6:00055910 <*>
+840,<*> <*> 30:00040000 31:00040230
+886,L3 major internal error
+910,20:00000008 21:00000028 <*> <*>
+914,"Error receiving packet on tree network, <*> <*> <*> <*> <*> <*> <*> <*> <*> <*> <*> <*> PSR1=00000000 PRXF=00000002 PIXF=00000007"
+915,ddr: activating redundant bit steering for next allocation: rank=0 <*>
+926,<*> <*> 26:00240000 27:00230000
+952,<*> <*> 18:00000000 19:0023ff70
+962,4:003b0000 5:003b0000 <*> <*>
+967,24:00000008 25:00000008 <*> <*>
+970,<*> <*> 2:1eeeeeee 3:b1145000
+976,<*> 1:0feea610 2:1eeeeeee <*>
+979,20:0021fa14 <*> 22:00282c30 <*>
+990,L1 DCACHE summary averages: #ofDirtyLines: <*> out of 1024 #ofDirtyDblWord: <*> out of 4096
+991,No power module U58 found found on link card
+992,Temperature Over Limit on link card
+993,Link PGOOD error latched on link card
+1011,4:0fee0700 <*> 6:002a0000 <*>
+1012,8:0000002c 9:00000030 <*> <*>
+1019,Local PGOOD error latched on link card
+1033,<*> <*> 30:00000008 31:003b7710
+1044,BGLMaster has been started: ./BGLMaster --consoleip 127.0.0.1 --consoleport 32035 --configfile bglmaster.init --autorestart y --db2profile /u/bgdb2cli/sqllib/db2profile --dbproperties db.properties
+1045,"critical input interrupt (unit=0x0b <*> warning for <*> <*> wire, suppressing further interrupts of same type"
+1046,<*> tree receiver <*> in re-synch state event(s) (dcr <*> detected over <*> seconds
+1047,<*> torus receiver <*> input pipe error(s) (dcr <*> detected and corrected over <*> seconds
+1048,"<*> ddr error(s) detected and corrected on rank 0, symbol <*> over <*> seconds"
+1049,total of <*> ddr error(s) detected and corrected over <*> seconds
+1050,<*> <*> <*> error(s) (dcr <*> detected and corrected over <*> seconds
+1051,idoproxy communication failure: socket closed
+1058,Machine Check Status Register: <*>
+1059,Machine State Register: <*>
+1060,Core Configuration Register 0: <*>
+1061,DDR failing info register: DDR Fail Info Register: <*>
+1062,General Purpose Registers:
+1071,Special Purpose Registers:
+1074,dbcr0=0x00000000 dbsr=0x00000000 <*>
+1075,Floating Point Status and Control Register: <*>
+1076,exception <*>
+1077,enabled exception summary................0
+1078,invalid operation exception <*>
+1079,overflow exception.......................0
+1080,underflow <*>
+1081,divide-by-zero <*>
+1082,inexact <*>
+1083,invalid <*>
+1084,fraction <*>
+1085,quiet NaN................................0
+1086,minus <*>
+1087,minus normalized <*>
+1088,minus denormalized number................0
+1089,plus <*>
+1090,plus denormalized number.................0
+1091,plus normalized <*>
+1092,reserved.................................0
+1093,invalid operation exception (int cnvt)...0
+1094,enable invalid operation exceptions......0
+1095,enable overflow exceptions...............0
+1096,enable underflow exceptions..............0
+1097,enable divide-by-zero exceptions.........0
+1098,enable inexact exceptions................0
+1099,enable non-IEEE mode.....................0
+1100,round nearest............................0
+1101,round toward <*>
+1102,Floating Point Registers:
+1103,<*> ffffffff ffffffff ffffffff
+1104,"ciod: Received signal <*> <*> errno=0, <*>"
+1105,PrepareForService shutting down <*> <*> <*> <*> <*> <*> as part of Service Action <*>
+1106,Power Good signal deactivated: <*> A service action may be required.
+1107,<*> torus <*> <*> <*> error(s) (dcr <*> detected and corrected over <*> seconds
+1108,ciod: Error reading message prefix on CioStream socket to <*> <*> <*> <*> <*>
+1109,EndServiceAction is restarting the <*> cards in Midplane <*> as part of Service Action <*>
+1110,Target=ido://FF:F2:9F:16:D5:01:00:0D:60:E9:2A:FE/JTAG/0 Message=Invalid JtagId = ffffffff Run environmental monitor to diagnose possible hardware failure.
+1123,"com.ibm.bgldevices.BulkPowerModule with VPD of com.ibm.bgldevices.BulkPowerModule$VpdReply: IBM Part Number: 53P5763, Vendor: Cherokee International, Vendor Serial Number: 4274124, Assembly Revision: "
+1124,monitor caught java.lang.IllegalStateException: while executing CONTROL Operation caught java.io.EOFException and is stopping
+1125,monitor caught java.lang.IllegalStateException: while executing <*> Operation caught java.net.SocketException: Broken pipe and is stopping
+1126,While reading FanModule caught java.lang.IllegalStateException: while executing I2C Operation caught java.net.SocketException: Broken pipe
+1127,Hardware monitor caught java.lang.IllegalStateException: while executing I2C Operation caught java.net.SocketException: Broken pipe and is stopping
+1128,While setting fan speed caught java.lang.IllegalStateException: while executing I2C Operation caught java.lang.IllegalStateException: client not in a usable state because java.net.SocketException: Broken pipe
+1129,While reading FanModule caught java.lang.IllegalStateException: while executing I2C Operation caught java.lang.IllegalStateException: client not in a usable state because java.lang.IllegalStateException: client not in a usable state because java.net.SocketException: Broken pipe
+1130,While setting fan speed caught java.lang.IllegalStateException: while executing I2C Operation caught java.lang.IllegalStateException: client not in a usable state because java.lang.IllegalStateException: client not in a usable state because java.lang.IllegalStateException: client not in a usable state because java.net.SocketException: Broken pipe
+1131,While reading FanModule caught java.lang.IllegalStateException: while executing I2C Operation caught java.lang.IllegalStateException: client not in a usable state because java.lang.IllegalStateException: client not in a usable state because java.lang.IllegalStateException: client not in a usable state because java.lang.IllegalStateException: client not in a usable state because java.net.SocketException: Broken pipe
+1132,While setting fan speed caught java.lang.IllegalStateException: while executing I2C Operation caught java.lang.IllegalStateException: client not in a usable state because java.lang.IllegalStateException: client not in a usable state because java.lang.IllegalStateException: client not in a usable state because java.lang.IllegalStateException: client not in a usable state because java.lang.IllegalStateException: client not in a usable state because java.net.SocketException: Broken pipe
+1133,While reading FanModule caught java.lang.IllegalStateException: while executing I2C Operation caught java.lang.IllegalStateException: client not in a usable state because java.lang.IllegalStateException: client not in a usable state because java.lang.IllegalStateException: client not in a usable state because java.lang.IllegalStateException: client not in a usable state because java.lang.IllegalStateException: client not in a usable state because java.lang.IllegalStateException: client not in a usable state because java.net.SocketException: Broken pipe
+1134,While setting fan speed caught java.lang.IllegalStateException: while executing I2C Operation caught java.lang.IllegalStateException: client not in a usable state because java.lang.IllegalStateException: client not in a usable state because java.lang.IllegalStateException: client not in a usable state because java.lang.IllegalStateException: client not in a usable state because java.lang.IllegalStateException: client not in a usable state because java.lang.IllegalStateException: client not in a usable state because java.lang.IllegalStateException: client not in a usable state because java.net.SocketException: Broken pipe
+1135,While reading FanModule caught java.lang.IllegalStateException: while executing I2C Operation caught java.lang.IllegalStateException: client not in a usable state because java.lang.IllegalStateException: client not in a usable state because java.lang.IllegalStateException: client not in a usable state because java.lang.IllegalStateException: client not in a usable state because java.lang.IllegalStateException: client not in a usable state because java.lang.IllegalStateException: client not in a usable state because java.lang.IllegalStateException: client not in a usable state because java.lang.IllegalStateException: client not in a usable state because java.net.SocketException: Broken pipe
+1136,While setting fan speed caught java.lang.IllegalStateException: while executing I2C Operation caught java.lang.IllegalStateException: client not in a usable state because java.lang.IllegalStateException: client not in a usable state because java.lang.IllegalStateException: client not in a usable state because java.lang.IllegalStateException: client not in a usable state because java.lang.IllegalStateException: client not in a usable state because java.lang.IllegalStateException: client not in a usable state because java.lang.IllegalStateException: client not in a usable state because java.lang.IllegalStateException: client not in a usable state because java.lang.IllegalStateException: client not in a usable state because java.net.SocketException: Broken pipe
+1137,While reading FanModule caught java.lang.IllegalStateException: while executing I2C Operation caught java.lang.IllegalStateException: client not in a usable state because java.lang.IllegalStateException: client not in a usable state because java.lang.IllegalStateException: client not in a usable state because java.lang.IllegalStateException: client not in a usable state because java.lang.IllegalStateException: client not in a usable state because java.lang.IllegalStateException: client not in a usable state because java.lang.IllegalStateException: client not in a usable state because java.lang.IllegalStateException: client not in a usable state because java.lang.IllegalStateException: client not in a usable state because java.lang.IllegalStateException: client not in a usable state because java.net.SocketException: Broken pipe
+1138,Hardware monitor caught java.net.SocketException: Broken pipe and is stopping
+1139,"ciod: Error loading -mode VN: invalid or missing program image, No such file or directory"
+1165,MACHINE CHECK <*> <*> <*> <*> iar 0x00000000 lr <*>
+1166,ciod: Error reading message prefix on CioStream socket to <*> Connection timed out
+1167,Exception Syndrome Register: <*>
+1177,<*> 00000000 <*> 00000000
+1196,<*> <*> 00000000 00000000
+1197,mmcs_db_server has been started: ./mmcs_db_server --useDatabase BGL --dbproperties db.properties --iolog /bgl/BlueLight/logs/BGL --reconnect-blocks all --shutdown-timeout 120 --shutdown-timeout 240
+1198,idoproxy communication failure: BGLERR_IDO_PKT_TIMEOUT connection lost to node/link/service card
+1199,ciod: In packet from node <*> <*> message still ready for node <*> <*> 00020000 00000003 00000000)
+1204,machine check interrupt <*> L2 dcache unit <*> <*> parity error
+1218,<*> <*> 0ffaa000 bfd98f2f
+1223,<*> <*> 00000000 c01c0000
+1224,<*> <*> 00000000 401c0000
+1232,<*> ffffffff d6ab5368 <*>
+1233,<*> ffffffff 00000000 <*>
+1239,<*> <*> 724b8988 bfdea458
+1263,<*> <*> 48b0e5c1 bfd7fac0
+1272,<*> <*> 3689c9ed bfd7fba9
+1281,<*> <*> b6976eae bfdc2100
+1290,<*> <*> 19cd9b6c bfb870b9
+1299,<*> <*> 98ea8be4 3f5e6e65
+1308,<*> <*> c1d36c4c 3f627cf5
+1327,<*> 00000000 00000000 <*>
+1335,<*> ffffffff 33333333 <*>
+1353,MidplaneSwitchController::clearPort() bll_clear_port failed: R63-M0-L0-U19-A
+1354,ciod: Error creating node map from file my_map.txt: No such file or directory
+1355,symbol................18
+1356,mask..................0x50
+1362,<*> 7ffff640 <*> 7ffff620
+1368,<*> 0ffcb46c 00000009 7ffff720
+1407,<*> microseconds spent in the rbs signal handler during <*> calls. <*> microseconds was the maximum time for a single instance of a correctable ddr.
+1408,"<*> total interrupts. <*> critical input interrupts. <*> microseconds total spent on critical input interrupts, <*> microseconds max time in a critical input interrupt."
+1409,instance of a correctable ddr. RAS KERNEL INFO 0 microseconds spent in the rbs signal handler during 0 calls. 0 microseconds was the maximum time for a single instance of a correctable ddr.
+1410,"max time in a cr RAS KERNEL INFO <*> total interrupts. 0 critical input interrupts. 0 microseconds total spent on critical input interrupts, 0 microseconds max time in a critical input interrupt."
+1423,"external input interrupt (unit=0x01 bit=0x09): number of corrected SRAM errors has exceeded threshold, suppressing further interrupts of same type"
+1424,ddr: Suppressing further CE interrupts
+1425,instruction TLB error interrupt
+1429,Kernel detected <*> integer alignment exceptions <*> iar <*> dear <*> <*> iar <*> dear <*> <*> iar <*> dear <*> <*> iar <*> dear <*> <*> iar <*> dear <*> <*> iar <*> dear <*> <*> iar <*> dear <*> <*> iar <*> dear <*>
+1512,"dear <*> <*> RAS KERNEL INFO Kernel detected <*> integer alignment exceptions <*> iar 0x00544ea8, dear <*> <*> iar 0x00544eb8, dear <*> <*> iar 0x00544ea8, dear <*> <*> iar 0x00544eb8, dear <*> <*> iar 0x00544ee0, dear <*> <*> iar 0x00544ef0, dear <*> <*> iar 0x00544ee0, dear <*> <*> iar 0x00544ef0, dear <*>"
+1513,ciod: Error loading /p/gb1/light3/sppm_chkpt/sppm: not a CNK program image
+1537,<*> <*> 00000000 3ff00000
+1542,0x78253038 <*>
+1553,<*> 3f4fffff fffffe7a 3f4fffff
+1555,<*> <*> 00000000 80000000
+1583,<*> <*> 000004dc 3fe00000
+1619,<*> <*> 00000000 3fe00000
+1620,<*> <*> 78d4fdf3 4043a6e9
+1621,"rts assertion failed: `vaddr % PAGE_SIZE_1M == 0' in `int initializeAppMemory(int, TLBEntry&, unsigned int, unsigned int)' at mmu.cc:540"
+1635,<*> <*> 92636fd5 bfb270e7
+1644,<*> <*> 00000000 bfe00000
+1680,<*> <*> 33333333 40873333
+1700,symbol................16
+1701,mask..................0x80
+1733,<*> 3ff66666 66666666 3ff66666
+1742,<*> bf216810 e50a1cb9 3f34ce3d
+1765,<*> <*> d9d7bdbb 3ddb7cdf
+1784,ciod: for node <*> incomplete data written to core file <*>
+1824,<REGISTER_DUMP_FRAGMENT>

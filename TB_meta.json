@@ -1,0 +1,38 @@
+{
+ "drain3_version": "0.9.11",
+ "source_url": "https://zenodo.org/record/3227177/files/Thunderbird.tar.gz",
+ "archive_member": "Thunderbird.log",
+ "lines_streamed": 10000000,
+ "sha256_first_lines": "a6098f91029989a27123f43ba8c8e6cf6124c4ffef75695248ef0c7ce963b477",
+ "parsed_lines": 10000000,
+ "failed_lines": 0,
+ "templates": 7029,
+ "component_token_ends_with_colon": 0.9190457,
+ "label_tokens_top": {
+  "-": 9646206,
+  "VAPI": 353659,
+  "EXT_FS": 54,
+  "SCSI": 46,
+  "CPU": 25,
+  "ECC": 10
+ },
+ "windows": 100000,
+ "anomalous_windows": 38262,
+ "split_counts": {
+  "train": [
+   70000,
+   36888
+  ],
+  "val": [
+   10000,
+   1071
+  ],
+  "test": [
+   20000,
+   303
+  ]
+ },
+ "V": 7029,
+ "templates_test_only": 372,
+ "split_rule": "BGL chunk rule: train 0,2,3,4,5,6,9 | val 1 | test 7,8"
+}

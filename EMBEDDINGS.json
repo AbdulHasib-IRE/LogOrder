@@ -1,0 +1,32 @@
+{
+ "HDFS": {
+  "file": "EMB_HDFS_MiniLM_L6_v2.npz",
+  "model": "sentence-transformers/all-MiniLM-L6-v2",
+  "shape": [
+   46,
+   384
+  ],
+  "row0": "zeros (padding)",
+  "template_strings_sha256": "fad000242e31d7d34f97a37d2fef57d67a14c753287df9facb3803e32de88d17"
+ },
+ "BGL": {
+  "file": "EMB_BGL_MiniLM_L6_v2.npz",
+  "model": "sentence-transformers/all-MiniLM-L6-v2",
+  "shape": [
+   528,
+   384
+  ],
+  "row0": "zeros (padding)",
+  "template_strings_sha256": "4d453a714d0f6b87397b441bf220485e5f91fb88bb8e176b033f6462c324dc63"
+ },
+ "TB": {
+  "file": "EMB_TB_MiniLM_L6_v2.npz",
+  "model": "sentence-transformers/all-MiniLM-L6-v2",
+  "shape": [
+   7030,
+   384
+  ],
+  "row0": "zeros (padding)",
+  "template_strings_sha256": "b35d8e789abbf8eb4db92634ef124f6b842b94a9c22fcd441c6b2e70ca211782"
+ }
+}

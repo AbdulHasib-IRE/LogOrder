@@ -1,0 +1,20 @@
+cff-version: 1.2.0
+message: "If you use this code or these results, please cite them as below."
+title: "LogOrder: code, data splits and results of an event-order shuffling study in log-based anomaly detection"
+type: software
+authors:
+  - family-names: "Hasib"
+    given-names: "Abdul"
+    orcid: "https://orcid.org/0009-0000-6630-4240"
+    affiliation: "Department of Internet of Things and Robotics Engineering, University of Frontier Technology, Bangladesh"
+version: "1.0.0"
+date-released: "2026-11-28"
+license: MIT
+repository-code: "https://github.com/AbdulHasib-IRE/LogOrder"
+keywords:
+  - log anomaly detection
+  - event order
+  - HDFS
+  - BGL
+  - Thunderbird
+  - replication package
