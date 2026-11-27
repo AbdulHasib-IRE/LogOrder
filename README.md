@@ -1,5 +1,9 @@
 # LogOrder: code, data splits and results of an event-order shuffling study in log-based anomaly detection
 
+[![DOI](https://zenodo.org/badge/DOI/10.5281/zenodo.24603872.svg)](https://doi.org/10.5281/zenodo.24603872)
+
+Archived on Zenodo: https://doi.org/10.5281/zenodo.24603872 (this DOI covers all versions and resolves to the latest).
+
 This repository holds the code, the exact data splits and every result file of a controlled study of event order in log-based anomaly detection. On three public log datasets (HDFS, BGL and Thunderbird), each detector is trained and tested three times on the same events: in their original order, after one fixed permutation applied to every session (`shuffled_fixed`), and after an independent random permutation of each session (`shuffled_session`). Only the order changes; the events, their counts and the session lengths stay the same.
 
 The layout is flat: scripts, result files and documentation all sit in this one folder.
@@ -20,7 +24,7 @@ The layout is flat: scripts, result files and documentation all sit in this one 
 | `MANIFEST.csv` | Size, row count and SHA-256 of every result and split file. |
 | `requirements.txt`, `CITATION.cff`, `LICENSE` | Environment, citation metadata and licence. |
 
-The per-run validation and test scores (3,314 `.npz` files) and the three template-embedding arrays are too large for GitHub. They are in `LogOrder_predictions.zip` in the Zenodo record of this release. They are needed only to re-run the bootstrap in `s23` or to re-score runs without training.
+The per-run validation and test scores (3,314 `.npz` files) and the three template-embedding arrays are too large for GitHub. They are archived separately on Zenodo as `LogOrder_predictions.zip`: https://doi.org/10.5281/zenodo.PREDICTIONS_DOI. They are needed only to re-run the bootstrap in `s23` or to re-score runs without training.
 
 ## Data
 
@@ -134,4 +138,6 @@ Code (`*.py`, `*.ipynb`): MIT licence, see `LICENSE`. Result, split and dictiona
 
 ## Citation
 
-See `CITATION.cff`, or the "Cite this repository" button on GitHub. The archived release, including `LogOrder_predictions.zip`, is on Zenodo.
+Hasib, A. (2026). *LogOrder: code, data splits and results of an event-order shuffling study in log-based anomaly detection* (Version 1.0.0) [Computer software]. Zenodo. https://doi.org/10.5281/zenodo.24603872
+
+The same entry is in `CITATION.cff` and behind the "Cite this repository" button on GitHub. The prediction archive has its own record: https://doi.org/10.5281/zenodo.PREDICTIONS_DOI.
